@@ -55,4 +55,4 @@ Config: `infra/langgraph.json`. Tracing guide: [docs/langsmith-run.md](docs/lang
 
 ## Questions
 
-Open an issue on GitHub or try the live demo at [gtmaxxin.app](https://gtmaxxin.app).
+Open an issue on GitHub.

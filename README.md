@@ -8,14 +8,11 @@ Describe your company and product. GTMaxxin maps markets, hunts buying signals, 
 
 ---
 
-## Live demo
+![Simplified GTMaxxin agent graph](docs/overview.png)
 
-| | |
-|---|---|
-| **Web app** | [gtmaxxin.app](https://gtmaxxin.app) |
-| **Repository** | [github.com/SJ2006-stack/msft_ai_hack_agent_swarm](https://github.com/SJ2006-stack/msft_ai_hack_agent_swarm) |
+The hosted demo is offline. You can [run it locally](#quick-start-judges--organizers), including a stub mode that needs no API keys. The [full agent graph](docs/screenshot.png) shows every node.
 
-Try the **Load demo input** button on the homepage, then launch a run. The report page streams agent status, logs, and the final GTM intelligence output.
+**Team:** [SJ2006-stack](https://github.com/SJ2006-stack), [ilovesounds](https://github.com/ilovesounds) and [Zopu23](https://github.com/Zopu23)
 
 ---
 
@@ -59,14 +56,15 @@ This is not a chatbot. Each agent has a specialized role, shared graph state, an
 
 ## Quick start (judges & organizers)
 
-### Option A — Use the hosted demo (fastest)
+### Option A — Check the swarm without API keys
 
-1. Open **[gtmaxxin.app](https://gtmaxxin.app)**
-2. Click **Load demo input** (or enter your own company / product)
-3. Click **Launch swarm**
-4. Watch the live agent graph, activity log, and report sections fill in (~2–3 min with real LLMs)
+After cloning and running `pnpm install` (steps 1 and 2 below):
 
-No install required.
+```bash
+MOCK_LLM=true MOCK_TOOLS=true pnpm smoke
+```
+
+This runs all 11 agents on stub data.
 
 ### Option B — Clone and run locally
 
@@ -74,8 +72,8 @@ No install required.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/SJ2006-stack/msft_ai_hack_agent_swarm.git
-cd msft_ai_hack_agent_swarm
+git clone https://github.com/SJ2006-stack/gtmaxxin.git
+cd gtmaxxin
 
 # 2. Install dependencies
 pnpm install
@@ -380,7 +378,7 @@ The business problem — *who should we sell to, why now, and how should we appr
 
 ---
 
-**Questions?** Open an issue on [GitHub](https://github.com/SJ2006-stack/msft_ai_hack_agent_swarm/issues) or try the live demo at [gtmaxxin.app](https://gtmaxxin.app). See [CONTRIBUTING.md](CONTRIBUTING.md) to hack on the swarm.
+**Questions?** Open an issue on [GitHub](https://github.com/SJ2006-stack/gtmaxxin/issues). See [CONTRIBUTING.md](CONTRIBUTING.md) to hack on the swarm.
 
 ---
 
