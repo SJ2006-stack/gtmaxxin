@@ -8,9 +8,17 @@ Describe your company and product. GTMaxxin maps markets, hunts buying signals, 
 
 ---
 
-![Simplified GTMaxxin agent graph](docs/overview.png)
+```mermaid
+flowchart LR
+  input_processor --> gtm_strategist
+  gtm_strategist --> market_mapper & signal_hunter
+  market_mapper & signal_hunter --> prospect_discovery
+  prospect_discovery --> decision_maker_finder & opportunity_scorer
+  decision_maker_finder & opportunity_scorer --> outreach_planner
+  outreach_planner --> report_assembler
+```
 
-The hosted demo is offline. You can [run it locally](#quick-start-judges--organizers), including a stub mode that needs no API keys. The [full agent graph](docs/screenshot.png) shows every node.
+The hosted demo is offline. You can [run it locally](#quick-start-judges--organizers), including a stub mode that needs no API keys. The [full graph](docs/screenshot.png) includes the fan-out and join steps.
 
 **Team:** [SJ2006-stack](https://github.com/SJ2006-stack), [ilovesounds](https://github.com/ilovesounds) and [Zopu23](https://github.com/Zopu23)
 
